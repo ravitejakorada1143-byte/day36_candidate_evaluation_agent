@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentLens - AI Candidate Evaluation</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="brand">
+                <div class="brand-logo">TL</div>
+                <div>
+                    <h2>TalentLens</h2>
+                    <p>AI-Powered Recruitment Assistant</p>
+                </div>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Dashboard
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="welcome-section">
+            <span class="project-label">DAY 36 PROJECT</span>
+            <h1>Candidate Evaluation &amp; Job Recommendations</h1>
+            <p>
+                Evaluate candidate resumes and discover relevant job
+                opportunities using AI and skill matching.
+            </p>
+        </section>
+
+        <!-- Backend Status -->
+        <div class="backend-status">
+            <div>
+                <span class="status-dot"></span>
+                <strong>Backend Connection</strong>
+            </div>
+            <span>Day 36 Candidate Evaluation API is running</span>
+        </div>
+
+        <!-- Phase 01 -->
+        <section class="panel">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="phase-label">PHASE 01</span>
+                    <h2>Candidate Evaluation</h2>
+                    <p>Evaluate a candidate against the selected job requirements.</p>
+                </div>
+                <span class="phase-number">01</span>
+            </div>
+
+            <!-- Job Requirements -->
+            <div class="job-requirements">
+                <h3>Job Requirements</h3>
+                <h4>Java Developer</h4>
+
+                <p>
+                    <strong>Required Skills:</strong>
+                    Java, Object-Oriented Programming, SQL, Spring Boot
+                </p>
+
+                <p>
+                    <strong>Preferred Skills:</strong>
+                    REST API, Git, Python
+                </p>
+
+                <p>
+                    <strong>Minimum Experience:</strong> 1 year
+                </p>
+
+                <p>
+                    <strong>Education:</strong> B.Tech or equivalent
+                </p>
+            </div>
+
+            <!-- Resume Upload -->
+            <form id="resumeForm" enctype="multipart/form-data">
+
+                <div class="upload-section">
+                    <label for="resume">Upload Candidate Resume (.pdf / .docx)</label>
+
+                    <div class="upload-area">
+                        <div class="upload-icon">↑</div>
+                        <p>Choose a candidate resume</p>
+                        <span>Supported formats: PDF and DOCX</span>
+
+                        <input
+                            type="file"
+                            id="resume"
+                            name="resume"
+                            accept=".pdf,.docx"
+                            required
+                        >
+
+                        <div id="fileName">No file selected</div>
+                    </div>
+                </div>
+
+                <button type="submit" id="evaluateBtn">
+                    Evaluate Candidate
+                </button>
+
+            </form>
+
+            <!-- Loading -->
+            <div id="loading" class="loading" style="display:none;">
+                <div class="spinner"></div>
+                <p>AI is analyzing the candidate resume...</p>
+            </div>
+
+        </section>
+
+        <!-- Phase 02 -->
+        <section class="panel recommendations-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="phase-label">PHASE 02</span>
+                    <h2>Resume-Based Job Recommendations</h2>
+                    <p>
+                        Find relevant job openings in India based on
+                        candidate skills and experience.
+                    </p>
+                </div>
+                <span class="phase-number">02</span>
+            </div>
+
+            <div id="results">
+                <div class="empty-state">
+                    <div class="empty-icon">⌕</div>
+                    <h3>Job Recommendations Will Appear Here</h3>
+                    <p>Upload and evaluate a resume to discover matching opportunities.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>TalentLens | AI-Powered Candidate Evaluation Agent | Day 36</p>
+    </footer>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
